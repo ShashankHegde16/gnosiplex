@@ -1,4 +1,4 @@
-# Hopweave
+# Gnosiplex Multi-Hop RAG
 
 Retrieval and answer quality on three multi-hop QA benchmarks and EnterpriseRAG-Bench, a synthetic company knowledge base of 512k documents.
 
